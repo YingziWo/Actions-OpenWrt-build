@@ -2,7 +2,7 @@
 
 # Actions-OpenWrt
 
-[![immortalwrt_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/runs/43005192309/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/runs/43005192309)
+[![immortalwrt_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/immWrt-builder291102ubuntu-24-04.yml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/immWrt-builder291102ubuntu-24-04.yml)
 [![Lede_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/openwrt-builder.yml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/openwrt-builder.yml)
 
 # Attention:
