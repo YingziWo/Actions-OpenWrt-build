@@ -3,7 +3,11 @@
 # Actions-OpenWrt
 
 [![immortalwrt_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/immWrt-builder291102ubuntu-24-04.yml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/immWrt-builder291102ubuntu-24-04.yml)
-[![Lede_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/official-Wrt-from-Ledejj260909.yml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/official-Wrt-from-Ledejj260909.yml)
+[![Openwrt_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/official-Wrt-from-Ledejj260909.yml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/official-Wrt-from-Ledejj260909.yml)
+[![Lede_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/ledeJJ20260909-openwrt-builder.yml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/ledeJJ20260909-openwrt-builder.yml)
+[![Lienol_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/lienol-v25.12-builder-20261110.yml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/lienol-v25.12-builder-20261110.yml)
+[![iStoreOS_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/istoreos-v25.12.6-buileder.yaml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/istoreos-v25.12.6-buileder.yaml)
+[![iStoreOS24_x86_64](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/istoreos-v24.10.4-buileder.yaml/badge.svg)](https://github.com/YingziWo/Actions-OpenWrt-build/actions/workflows/istoreos-v24.10.4-buileder.yaml)
 
 # Attention:
    On October 3 ,2024, the upstream plugin repository (kiddin9/openwrt-packages) referenced in this project was deleted, affecting diy-***-part1.sh . To adjust the upstream reference source, please refer to diy-ledeSL-part1.sh for configuration adjustments.
